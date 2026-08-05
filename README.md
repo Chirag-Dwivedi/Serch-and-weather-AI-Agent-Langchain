@@ -1,2 +1,5 @@
-# Serch-and-weather-AI-Agent-Langchain
-This agent uses OpenAI, WeatherStack and Tavily search API to generate user specific answers using the latest internet information.
+conda create -n langagent python 3.11 -y
+
+conda activate langagent    
+
+pip install -r requirement.txt
